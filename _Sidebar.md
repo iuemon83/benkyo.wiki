@@ -1,2 +1,2 @@
-[[HOME]]
-[[test]]
+* [[HOME]]
+* [[test]]
